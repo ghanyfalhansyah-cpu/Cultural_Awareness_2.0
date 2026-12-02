@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Heroes of Indonesia — Surabaya 1945 &amp; Beyond</title>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+  <!-- LOOK: colors and shapes come from style.css -->
+  <link rel="stylesheet" href="CEESES.css">
+</head>
+
+<body>
+  <!-- MENU at the top -->
+  <header class="nav">
+    <div class="in">
+      <button class="brand disp" data-go="home"><b>1945</b>Indonesia</button>
+      <button class="burger" id="bg" aria-label="Open menu" aria-expanded="false">&#9776; Menu</button>
+      <nav class="menu" id="mn" aria-label="Main menu"><button data-go="home">Home</button><button
+          data-go="heroes">Heroes</button><button data-go="battle">The battle</button><button
+          data-go="sources">Sources</button></nav>
+    </div>
+  </header>
+  <!-- MAIN CONTENT: script.js fills this box with the current page -->
+  <div id="v"></div>
+  <div id="md" class="md" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="md-t"></div>
+  <footer class="ft">Facts compiled from Indonesian press and history references. <button class="lk"
+      data-go="sources">See sources</button></footer>
+  <button class="mu" id="mu" aria-pressed="false">♪ Gugur Bunga</button>
+  <!-- BEHAVIOR: clicks, pages and music come from heroes-data.js + JAPA SC.js -->
+  <script src="heroes-data.js"></script>
+  <script src="JAPA SC.js"></script>
+</body>
+
+</html>
