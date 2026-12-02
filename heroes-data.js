@@ -297,7 +297,7 @@ const HEROES_DATA = [
       "K.H. Abbas Abdul Jamil (also known as K.H. Abdullah Abbas) was a respected Islamic scholar from Buntet, Cirebon, West Java, who led the historic Buntet Islamic boarding school (pesantren) and served as a senior advisor (Mustasyar) of Nahdlatul Ulama.",
       "He mobilized pesantren communities and resistance fighters during Indonesia’s independence struggle, continuing the legacy of Cirebon’s scholars who defended the young republic. He was officially named a National Hero of Indonesia in 2026."
     ],
-    "photo": null,
+    "photo": "https://awsimages.detik.net.id/api/wm/2026/11/10/kh-abbas-abdul-jami-1794297509257_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
     "key": [
       "Led Pesantren Buntet in Cirebon, West Java",
       "Served as a senior Nahdlatul Ulama scholar",
@@ -305,7 +305,10 @@ const HEROES_DATA = [
     ],
     "legacy": "A pillar of West Java’s pesantren resistance and scholarship.",
     "url": "https://en.wikipedia.org/wiki/Abbas_Abdul_Jamil",
-    "pc": null,
+    "pc": [
+      "detikJabar: Profil KH Abbas Abdul Jamil",
+      "https://www.detik.com/jabar/berita/d-8746991/profil-kh-abbas-abdul-jamil-ulama-buntet-cirebon-yang-jadi-pahlawan-nasional"
+    ],
     "q": {
       "q": "What is Abbas Abdul Jamil especially remembered for?",
       "a": [
@@ -330,7 +333,7 @@ const HEROES_DATA = [
       "K.H. Abdul Chalim Leuwimunding was born in Majalengka, West Java, in 1898. He was an Islamic scholar and nationalist organizer who played a key role in founding Nahdlatul Ulama (NU) alongside K.H. Hasyim Asy’ari and K.H. Wahab Chasbullah.",
       "Active in both religious education and the struggle for Indonesian independence, he mobilized youth and santri across West and East Java. He was named a National Hero of Indonesia in 2023."
     ],
-    "photo": null,
+    "photo": "https://cdn0-production-images-kly.akamaized.net/-CO_jEyGEq60IRgmfHBgZcucc4o=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4642580/original/009817600_1699556564-KH_Abdul_Chalim.jpg",
     "key": [
       "Born in Majalengka, West Java in 1898",
       "Played a key role in co-founding Nahdlatul Ulama",
@@ -338,7 +341,10 @@ const HEROES_DATA = [
     ],
     "legacy": "An educator and scholar who helped unite Islam and Indonesian nationalism.",
     "url": "https://en.wikipedia.org/wiki/Abdul_Chalim",
-    "pc": null,
+    "pc": [
+      "Liputan6: Jejak Perjuangan KH Abdul Chalim",
+      "https://www.liputan6.com/regional/read/5449324/jejak-perjuangan-kh-abdul-chalim-pejuang-asal-majalengka-yang-diangkat-jadi-pahlawan-nasional-2023"
+    ],
     "q": {
       "q": "Which province of Indonesia is Abdul Chalim closely associated with?",
       "a": [
@@ -364,7 +370,7 @@ const HEROES_DATA = [
       "He was declared a National Hero of Indonesia in 2008 by then-president Susilo Bambang Yudhoyono.",
       "For enduring contributions to Indonesia’s freedom and nationhood, Abdul Halim Majalengka was officially named a National Hero of Indonesia in 2008."
     ],
-    "photo": null,
+    "photo": "https://asset.kompas.com/crops/W-1RDuq57tWMq_YtovYeC8_N-FU=/0x82:506x420/1200x675/data/photo/2021/07/20/60f6d47ac0593.jpg",
     "key": [
       "Origin / region: West Java (Java)",
       "Independence activist and Islamic scholar, Member of BPUPK",
@@ -372,7 +378,10 @@ const HEROES_DATA = [
     ],
     "legacy": "Honored in 2008 as a National Hero from West Java.",
     "url": "https://en.wikipedia.org/wiki/Abdul_Halim_(nationalist)",
-    "pc": null,
+    "pc": [
+      "Kompas Stori: Abdul Halim — Kiprah dan Perannya",
+      "https://www.kompas.com/stori/read/2021/07/23/080000179/abdul-halim--kiprah-dan-perannya"
+    ],
     "q": {
       "q": "In which year was Abdul Halim Majalengka officially named a National Hero of Indonesia?",
       "a": [
@@ -435,7 +444,7 @@ const HEROES_DATA = [
       "114/TK/1999 released on 13 October 1999, he was given the title of a National Hero of Indonesia.  He was the only Indonesian National Hero to die aged over 100.",
       "For enduring contributions to Indonesia’s freedom and nationhood, Abdul Kadir was officially named a National Hero of Indonesia in 1999."
     ],
-    "photo": null,
+    "photo": "https://asset.kompas.com/crops/NI5JN6AGW4LN2IaG-hBZFAqgkIk=/0x22:720x502/1200x675/data/photo/2021/06/18/60cc2ce441c6d.jpeg",
     "key": [
       "Origin / region: West Kalimantan (Kalimantan)",
       "Nobleman from Melawi, promoted economic development, fought against t…",
@@ -443,7 +452,10 @@ const HEROES_DATA = [
     ],
     "legacy": "Honored in 1999 as a National Hero from West Kalimantan.",
     "url": "https://en.wikipedia.org/wiki/Temenggung_Setia_Pahlawan",
-    "pc": null,
+    "pc": [
+      "Kompas Stori: Tumenggung Setia Pahlawan",
+      "https://www.kompas.com/stori/read/2021/06/21/200000079/tumenggung-setia-pahlawan--peran-dan-perjuangannya"
+    ],
     "q": {
       "q": "Which province of Indonesia is Abdul Kadir closely associated with?",
       "a": [
@@ -983,7 +995,7 @@ const HEROES_DATA = [
       "Achmad Rifa'i (1786–1870) was an Islamic thinker and writer known for his anti-Dutch stance. He was registered as a National Hero of Indonesia in 2004.",
       "Ahmad Rifa'i is closely associated with Central Java and was officially designated a National Hero of Indonesia in 2004."
     ],
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/K.H_Ahmad_Rifa%27i.png/500px-K.H_Ahmad_Rifa%27i.png?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpWv4BZiIKvu0sMYr4qsA7hoRLKDKxX0g6f0eUmLw1lmCVwV2N2TUwyVhM&s=10",
     "key": [
       "Origin / region: Central Java (Java)",
       "Islamic thinker and writer known for his anti-Dutch stance",
@@ -1087,7 +1099,7 @@ const HEROES_DATA = [
     "elev": "1965",
     "prov": "Central Java",
     "region": "Java",
-    "role": "Leader of the Army, killed by the 30&nbsp;September Movement",
+    "role": "Leader of the Army, killed by the 30 September Movement",
     "bio": [
       "Ahmad Yani (19 June 1922 – 1 October 1965) was the Minister/Commander of the Army (Indonesian: Menteri/Panglima Angkatan Darat), a position equivalent to the modern Chief of Staff of Indonesian Army who was killed by members of the 30 September Movement during an attempt to kidnap him from his house.",
       "Ahmad Yani is closely associated with Central Java and was officially designated a National Hero of Indonesia in 1965."
@@ -1095,7 +1107,7 @@ const HEROES_DATA = [
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Ahmad_Yani.jpg/500px-Ahmad_Yani.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "key": [
       "Origin / region: Central Java (Java)",
-      "Leader of the Army, killed by the 30&nbsp;September Movement",
+      "Leader of the Army, killed by the 30 September Movement",
       "Named National Hero of Indonesia in 1965"
     ],
     "legacy": "Honored in 1965 as a National Hero from Central Java.",
@@ -1459,7 +1471,7 @@ const HEROES_DATA = [
       "Born the son of I Makkulau Daeng Serang Karaeng Lembangparang, Sultan of Gowa, his father appointed him Lieutenant of the Royal Army of Gowa in 1905 after a rebellion against the Dutch broke out.  When his father died, he continued with guerrilla warfare.",
       "For enduring contributions to Indonesia’s freedom and nationhood, Andi Mappanyukki was officially named a National Hero of Indonesia in 2004."
     ],
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/2/20/Andi_Mappanyukki.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo": "https://civitasbook.com/_z_album_k/l2/n1/p/aaaaalnp122_pahlawan201402141558510.jpg",
     "key": [
       "Origin / region: South Sulawesi (Sulawesi)",
       "Bugis nobleman, led attacks against Dutch forces, father of Andi Abdu…",
@@ -1955,7 +1967,7 @@ const HEROES_DATA = [
       "q": "What is Cokroaminoto especially remembered for?",
       "a": [
         "Politician, leader of Sarekat Islam, mentor to Sukarno",
-        "Colonel in the Army, killed by the 30&nbsp;September Movement",
+        "Colonel in the Army, killed by the 30 September Movement",
         "Leader of a rebellion against the Japanese occupation forces in Blitar",
         "Independence activist, first governor of Sumatra"
       ],
@@ -1976,7 +1988,7 @@ const HEROES_DATA = [
       "She was posthumously awarded the title of National Hero of Indonesia on 2 May 1964 by the Indonesian government.  She was exiled to Sumedang, West Java, because the Dutch colonial government was terrified of her massive political and spiritual influence.",
       "For enduring contributions to Indonesia’s freedom and nationhood, Cut Nyak Dhien was officially named a National Hero of Indonesia in 1964."
     ],
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/6/62/Cut_Nyak_Dien_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo": "https://www.biografiku.com/wp-content/uploads/2011/09/Cut-Nyak-Dhien-_-duniabebaz.com_.jpg",
     "key": [
       "Origin / region: Aceh (Sumatra)",
       "Acehnese guerrilla leader who fought against Dutch colonial forces; w…",
@@ -2048,7 +2060,7 @@ const HEROES_DATA = [
       "Depati Amir was born in Mendara, Bangka, in 1805 and became one of Bangka Belitung’s foremost resistance leaders. He led a widespread uprising against Dutch colonial rule and their control over Bangka’s tin mines.",
       "Because his resistance threatened colonial mining interests, the Dutch captured and exiled him to Kupang, East Nusa Tenggara, where he died in 1869. Named a National Hero in 2018, his name is commemorated in Pangkalpinang’s airport and stadium."
     ],
-    "photo": null,
+    "photo": "https://profilulama.ahmadalfajri.com/wp-content/uploads/2026/05/Depati-Amir.jpg",
     "key": [
       "Led resistance against Dutch rule on Bangka Island",
       "Exiled to Kupang, East Nusa Tenggara until 1869",
@@ -2056,7 +2068,10 @@ const HEROES_DATA = [
     ],
     "legacy": "The enduring symbol of Bangka’s struggle against colonial exploitation.",
     "url": "https://en.wikipedia.org/wiki/Depati_Amir",
-    "pc": null,
+    "pc": [
+      "Indozone Babel: Profil Pahlawan Nasional Depati Amir",
+      "https://babel.indozone.id/lifestyle/2486719858/profil-pahlawan-nasional-depati-amir-perjuangan-dan-kisah-akhir-hidupnya"
+    ],
     "q": {
       "q": "What is Depati Amir especially remembered for?",
       "a": [
@@ -2150,7 +2165,7 @@ const HEROES_DATA = [
     "elev": "1965",
     "prov": "North Sumatra",
     "region": "Sumatra",
-    "role": "General in the Army, killed by the 30&nbsp;September Movement",
+    "role": "General in the Army, killed by the 30 September Movement",
     "bio": [
       "Donald Isaac Pandjaitan (EYD: Donald Isaac Panjaitan; 9 June 1925 – 1 October 1965) was an Indonesian general who was killed during a kidnapping attempt by the members of the 30 September Movement. Of the six army generals killed in the coup attempt, he was the only Christian.",
       "Donald Isaac Panjaitan is closely associated with North Sumatra and was officially designated a National Hero of Indonesia in 1965."
@@ -2158,7 +2173,7 @@ const HEROES_DATA = [
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/D._I._Pandjaitan.jpg/500px-D._I._Pandjaitan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "key": [
       "Origin / region: North Sumatra (Sumatra)",
-      "General in the Army, killed by the 30&nbsp;September Movement",
+      "General in the Army, killed by the 30 September Movement",
       "Named National Hero of Indonesia in 1965"
     ],
     "legacy": "Honored in 1965 as a National Hero from North Sumatra.",
@@ -2170,12 +2185,12 @@ const HEROES_DATA = [
     "q": {
       "q": "What is Donald Isaac Panjaitan especially remembered for?",
       "a": [
-        "General in the Army, killed by the 30&nbsp;September Movement",
+        "General in the Army, killed by the 30 September Movement",
         "Islamic scholar, pesantren leader and independence fighter",
         "Minang Islamic leader, politician, independence activist",
         "Diplomat, former prime minister of Indonesia"
       ],
-      "why": "Donald Isaac Panjaitan (North Sumatra) is remembered as: General in the Army, killed by the 30&nbsp;September Movement."
+      "why": "Donald Isaac Panjaitan (North Sumatra) is remembered as: General in the Army, killed by the 30 September Movement."
     }
   },
   {
@@ -2503,7 +2518,7 @@ const HEROES_DATA = [
         "General, deputy chief-of-staff of the Army",
         "Independence activist, lawyer, and politician, first Minister of Social Affairs",
         "Islamic cleric, militia leader during the Java War",
-        "General in the Army, killed by the 30&nbsp;September Movement"
+        "General in the Army, killed by the 30 September Movement"
       ],
       "why": "Gatot Subroto (Central Java) is remembered as: General, deputy chief-of-staff of the Army."
     }
@@ -2631,7 +2646,7 @@ const HEROES_DATA = [
       "Following his capture, he was hanged for murder.",
       "For enduring contributions to Indonesia’s freedom and nationhood, Harun Thohir was officially named a National Hero of Indonesia in 1968."
     ],
-    "photo": null,
+    "photo": "https://awsimages.detik.net.id/content/2014/02/06/10/183755_usmanharunstraitstime.jpg?w=650",
     "key": [
       "Origin / region: East Java (Java)",
       "Bombed the Hong Kong and Shanghai Bank building in Singapore during t…",
@@ -2639,7 +2654,10 @@ const HEROES_DATA = [
     ],
     "legacy": "Honored in 1968 as a National Hero from East Java.",
     "url": "https://en.wikipedia.org/wiki/Harun_Thohir",
-    "pc": null,
+    "pc": [
+      "detikNews: Mengenal Sepak Terjang Usman dan Harun",
+      "https://news.detik.com/berita/d-2489687/mengenal-sepak-terjang-pahlawan-nasional-usman-dan-harun"
+    ],
     "q": {
       "q": "Which province of Indonesia is Harun Thohir closely associated with?",
       "a": [
@@ -3434,7 +3452,7 @@ const HEROES_DATA = [
       "Usman was executed alongside his accomplice Harun Said for the murders of the three deceased victims from the MacDonald House bombing.",
       "For enduring contributions to Indonesia’s freedom and nationhood, Janatin was officially named a National Hero of Indonesia in 1968."
     ],
-    "photo": null,
+    "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjOE8-JGHeDEO3SYJ5x9UmYtl0smltcWOvc_Jj4gAKg61lCNZlgai3ou36&s=10",
     "key": [
       "Origin / region: Central Java (Java)",
       "Bombed the Hong Kong and Shanghai Bank building in Singapore during t…",
@@ -3442,7 +3460,10 @@ const HEROES_DATA = [
     ],
     "legacy": "Honored in 1968 as a National Hero from Central Java.",
     "url": "https://en.wikipedia.org/wiki/Usman_Haji_Muhammad_Ali",
-    "pc": null,
+    "pc": [
+      "Arsip Sejarah Usman Janatin dan Harun Thohir",
+      "https://www.arifsae.com/2019/02/mengenal-usman-janatin-dan-harun-tohir.html"
+    ],
     "q": {
       "q": "In which year was Janatin officially named a National Hero of Indonesia?",
       "a": [
@@ -3683,7 +3704,7 @@ const HEROES_DATA = [
     "elev": "1965",
     "prov": "Central Java",
     "region": "Java",
-    "role": "General in the Army, killed by the 30&nbsp;September Movement",
+    "role": "General in the Army, killed by the 30 September Movement",
     "bio": [
       "Katamso Darmokusumo (5 February 1923 – 1 October 1965) was the commander of Military District (Korem) 072 in the Diponegoro Area Military command of the Indonesian Army in Central Java.  He was kidnapped on 1 October 1965 and killed later the same day by members of the 30 September Movement.",
       "He was declared one of Indonesia's national heroes.",
@@ -3692,7 +3713,7 @@ const HEROES_DATA = [
     "photo": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Katamso_Darmokusumo_1966_Indonesia_stamp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "key": [
       "Origin / region: Central Java (Java)",
-      "General in the Army, killed by the 30&nbsp;September Movement",
+      "General in the Army, killed by the 30 September Movement",
       "Named National Hero of Indonesia in 1965"
     ],
     "legacy": "Honored in 1965 as a National Hero from Central Java.",
@@ -3704,12 +3725,12 @@ const HEROES_DATA = [
     "q": {
       "q": "What is Katamso Darmokusumo especially remembered for?",
       "a": [
-        "General in the Army, killed by the 30&nbsp;September Movement",
+        "General in the Army, killed by the 30 September Movement",
         "Politician and independence activist, first Governor of Central Java",
         "Simalungun Batak ruler and anti-colonial strategist",
         "Brigadier General in the Army, killed while putting down a rebellion in Sulawesi"
       ],
-      "why": "Katamso Darmokusumo (Central Java) is remembered as: General in the Army, killed by the 30&nbsp;September Movement."
+      "why": "Katamso Darmokusumo (Central Java) is remembered as: General in the Army, killed by the 30 September Movement."
     }
   },
   {
@@ -4253,7 +4274,7 @@ const HEROES_DATA = [
       "q": "What is Maria Walanda Maramis especially remembered for?",
       "a": [
         "Women's rights advocate and educator",
-        "General in the Army, killed by the 30&nbsp;September Movement",
+        "General in the Army, killed by the 30 September Movement",
         "Balinese leader who fought against Dutch colonial forces",
         "Composer known for numerous patriotic songs"
       ],
@@ -4451,7 +4472,7 @@ const HEROES_DATA = [
     "elev": "1965",
     "prov": "East Java",
     "region": "Java",
-    "role": "General in the Army, killed by the 30&nbsp;September Movement",
+    "role": "General in the Army, killed by the 30 September Movement",
     "bio": [
       "Lieutenant General Mas Tirtodarmo Haryono (20 January 1924 – 1 October 1965) also known as M. T.",
       "Haryono was a general officer in the Indonesian Army who was killed during an attempt to kidnap him from his home by members of the 30 September Movement in the early hours of 1 October 1965.",
@@ -4460,7 +4481,7 @@ const HEROES_DATA = [
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/MT_Haryono.jpg/500px-MT_Haryono.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "key": [
       "Origin / region: East Java (Java)",
-      "General in the Army, killed by the 30&nbsp;September Movement",
+      "General in the Army, killed by the 30 September Movement",
       "Named National Hero of Indonesia in 1965"
     ],
     "legacy": "Honored in 1965 as a National Hero from East Java.",
@@ -4472,12 +4493,12 @@ const HEROES_DATA = [
     "q": {
       "q": "What is Mas Tirtodarmo Haryono especially remembered for?",
       "a": [
-        "General in the Army, killed by the 30&nbsp;September Movement",
+        "General in the Army, killed by the 30 September Movement",
         "Women's rights advocate and educator",
         "Islamic scholar and politician, fifth Prime Minister of Indonesia",
         "Early woman politician, fought against the Dutch during the National Revolution"
       ],
-      "why": "Mas Tirtodarmo Haryono (East Java) is remembered as: General in the Army, killed by the 30&nbsp;September Movement."
+      "why": "Mas Tirtodarmo Haryono (East Java) is remembered as: General in the Army, killed by the 30 September Movement."
     }
   },
   {
@@ -4493,7 +4514,7 @@ const HEROES_DATA = [
       "Maskun Sumadiredja (25 May 1907 – 4 January 1986) was an Indonesian independence activist and politician. He is now regarded as a National Hero of Indonesia, a title he was posthumously awarded in 2004.",
       "Maskun Sumadireja is closely associated with West Java and was officially designated a National Hero of Indonesia in 2004."
     ],
-    "photo": null,
+    "photo": "https://civitasbook.com/_z_album_k/k2/n1/p/aaaaaknp121_pahlawan.jpg",
     "key": [
       "Origin / region: West Java (Java)",
       "Independence activist and politician",
@@ -4501,7 +4522,10 @@ const HEROES_DATA = [
     ],
     "legacy": "Honored in 2004 as a National Hero from West Java.",
     "url": "https://en.wikipedia.org/wiki/Maskoen_Soemadiredja",
-    "pc": null,
+    "pc": [
+      "Kompas Stori: Maskoen Soemadiredja",
+      "https://www.kompas.com/stori/read/2021/06/29/170000079/maskoen-soemadiredja--kiprah-dan-perjuangannya"
+    ],
     "q": {
       "q": "Which province of Indonesia is Maskun Sumadireja closely associated with?",
       "a": [
@@ -4690,7 +4714,7 @@ const HEROES_DATA = [
       "a": [
         "Prominent army general",
         "National Hero from Indonesia",
-        "General in the Army, killed by the 30&nbsp;September Movement",
+        "General in the Army, killed by the 30 September Movement",
         "Sultan of Riau Lingga, fought against Dutch colonial forces"
       ],
       "why": "Mohammad Jusuf (South Sulawesi) is remembered as: Prominent army general."
@@ -5184,7 +5208,7 @@ const HEROES_DATA = [
       "Opu Daeng Risaju (born Famajjah 1880 in Palopo, Dutch East Indies – died 10 February 1964) was an Indonesian independence activist. She was canonized as a National Hero of Indonesia in 2006.",
       "Opu Daeng Risaju is closely associated with South Sulawesi and was officially designated a National Hero of Indonesia in 2006."
     ],
-    "photo": null,
+    "photo": "https://islami.co/wp-content/uploads/2022/05/opu-daeng.jpg",
     "key": [
       "Origin / region: South Sulawesi (Sulawesi)",
       "Early woman politician, fought against the Dutch during the National …",
@@ -5192,7 +5216,10 @@ const HEROES_DATA = [
     ],
     "legacy": "Honored in 2006 as a National Hero from South Sulawesi.",
     "url": "https://en.wikipedia.org/wiki/Opu_Daeng_Risaju",
-    "pc": null,
+    "pc": [
+      "detikSulsel: Biografi Opu Daeng Risadju",
+      "https://www.detik.com/sulsel/berita/d-6474512/biografi-opu-daeng-risadju-wanita-bangsawan-dari-luwu-yang-jadi-pejuang"
+    ],
     "q": {
       "q": "In which year was Opu Daeng Risaju officially named a National Hero of Indonesia?",
       "a": [
@@ -5235,7 +5262,7 @@ const HEROES_DATA = [
         "Politician and independence activist",
         "Sultan of Gowa, fought against Dutch colonial forces",
         "Independence activist, politician, and guerrilla fighter",
-        "General in the Army, killed by the 30&nbsp;September Movement"
+        "General in the Army, killed by the 30 September Movement"
       ],
       "why": "Oto Iskandar di Nata (West Java) is remembered as: Politician and independence activist."
     }
@@ -5254,7 +5281,7 @@ const HEROES_DATA = [
       "Posthumously, he was recognised as a National Hero of Indonesia (Pahlawan Nasional) and Bintang Maha Putra Adipradana in 2006.",
       "For enduring contributions to Indonesia’s freedom and nationhood, Pajonga Daeng Ngalle Polobangkeng was officially named a National Hero of Indonesia in 2006."
     ],
-    "photo": null,
+    "photo": "https://cdn1-production-images-kly.akamaized.net/4OGX-i-lToajkGoWeJJs1BvtYBY=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/468982/original/171106bpejuang.jpg",
     "key": [
       "Origin / region: South Sulawesi (Sulawesi)",
       "Coordinated attacks in South Sulawesi during the National Revolution,…",
@@ -5262,7 +5289,10 @@ const HEROES_DATA = [
     ],
     "legacy": "Honored in 2006 as a National Hero from South Sulawesi.",
     "url": "https://en.wikipedia.org/wiki/Pajonga_Daeng_Ngalle",
-    "pc": null,
+    "pc": [
+      "Liputan6: Pajonga Daeng Ngalle, Sosok Pejuang dari Takalar",
+      "https://www.liputan6.com/news/read/132725/pajonga-daeng-ngalle-sosok-pejuang-dari-takalar"
+    ],
     "q": {
       "q": "Which province of Indonesia is Pajonga Daeng Ngalle Polobangkeng closely associated with?",
       "a": [
@@ -5781,7 +5811,7 @@ const HEROES_DATA = [
       "q": "What is Raden Suleiman Effendi Kusumahatmaja especially remembered for?",
       "a": [
         "First Chief Justice of the Supreme Court of Indonesia",
-        "General in the Army, killed by the 30&nbsp;September Movement",
+        "General in the Army, killed by the 30 September Movement",
         "Early journalist, exiled for his anti-Dutch editorials",
         "Islamic scholar, freedom fighter and Tebuireng pesantren leader"
       ],
@@ -5911,7 +5941,7 @@ const HEROES_DATA = [
       "Raja Haji Fisabilillah (full name Raja Haji Fisabilillah ibni Daeng Chelak) (1727 – 18 June 1784) was a Bugis-Malay warrior, and also the 4th Yang di-Pertuan Muda of Riau from 1777 to 1784.",
       "Raja Haji Fisabilillah is closely associated with Riau Islands and was officially designated a National Hero of Indonesia in 1997."
     ],
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Cap_Mohor_Raja_Haji_Fii_Sabilillah.jpg/500px-Cap_Mohor_Raja_Haji_Fii_Sabilillah.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRncZw_EUAY8kIOX7JAcYylO6-S0cYn8_ni_LpWNyIxfw&s",
     "key": [
       "Origin / region: Riau Islands (Sumatra)",
       "Warrior from Riau who fought against Dutch colonial forces",
@@ -6167,7 +6197,7 @@ const HEROES_DATA = [
       "Tuan Rondahaim Saragih Garingging (1828–1891) was the 14th ruler of Partuanan Raya in Simalungun, North Sumatra. His relentless tactical defense kept his territory unconquered throughout his lifetime.",
       "Dutch colonial authorities nicknamed him the “Napoleon of the Bataks” for his fierce resistance. He was officially honored as a National Hero of Indonesia in 2025."
     ],
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Conferment_of_the_Title_of_National_Hero_to_Rondahaim_Saragih_Garingging_at_the_State_Palace.png/500px-Conferment_of_the_Title_of_National_Hero_to_Rondahaim_Saragih_Garingging_at_the_State_Palace.png",
+    "photo": "https://pict.sindonews.com/webp/732/pena/news/2023/10/09/15/1221421/raja-tuan-rondahaim-saragih-garingging-diusulkan-dapat-gelar-pahlawan-nasional-vib.webp",
     "key": [
       "14th ruler of Partuanan Raya in Simalungun, North Sumatra",
       "Dubbed “Napoleon der Bataks” by Dutch colonial forces",
@@ -6203,7 +6233,7 @@ const HEROES_DATA = [
       "Dr. Rubini Natawisastra (1906–1944) was a STOVIA-trained physician who devoted his life to public health in Pontianak and rural West Kalimantan, traveling by boat to treat villagers free of charge.",
       "Active in Parindra and underground resistance against Japanese occupation, he refused evacuation to Java in order to keep caring for local communities and was executed during the Mandor tragedy in 1944. He was named a National Hero in 2022."
     ],
-    "photo": null,
+    "photo": "https://asset.kompas.com/crops/4SIbjhgUTzlAeRVNhr2QcjywCjM=/19x0:715x464/1200x675/filters:watermark(data/photo/2026/01/30/697c815a5f0b9.png,0,-0,1)/data/photo/2022/11/07/6368f2179d3a4.jpg",
     "key": [
       "Served communities across Pontianak and West Kalimantan by boat",
       "Joined underground resistance during Japanese occupation",
@@ -6211,7 +6241,10 @@ const HEROES_DATA = [
     ],
     "legacy": "A compassionate healer who stayed with his people to the end.",
     "url": "https://en.wikipedia.org/wiki/Rubini_Natawisastra",
-    "pc": null,
+    "pc": [
+      "Kompas: Biografi dr. Raden Rubini Natawisastra",
+      "https://regional.kompas.com/read/2022/11/07/190133078/biografi-drraden-rubini-natawisastra-sosok-dokter-dengan-misi-kemanusiaan"
+    ],
     "q": {
       "q": "What is Rubini Natawisastra especially remembered for?",
       "a": [
@@ -6309,7 +6342,7 @@ const HEROES_DATA = [
       "Salahuddin bin Talabuddin (1874–1948) was born in Patani, Central Halmahera, North Maluku. He organized political and religious resistance against Dutch colonial rule across the Maluku archipelago.",
       "Exiled repeatedly to Sawahlunto, Nusakambangan, and Boven Digoel, he remained committed to Indonesian independence until he was executed in Ternate in June 1948. He was named a National Hero in 2022."
     ],
-    "photo": null,
+    "photo": "https://asset.kompas.com/crops/_ifUGoScLN4wrtsj4yWCcmqxJ2A=/422x134:643x282/1200x675/filters:watermark(data/photo/2026/01/30/697c815a5f0b9.png,0,-0,1)/data/photo/2022/11/07/63690b55b384e.jpg",
     "key": [
       "Born in Central Halmahera, North Maluku in 1874",
       "Exiled to Sawahlunto, Nusakambangan, and Boven Digoel",
@@ -6317,7 +6350,10 @@ const HEROES_DATA = [
     ],
     "legacy": "A North Maluku patriot who endured exile and martyrdom for independence.",
     "url": "https://en.wikipedia.org/wiki/Salahuddin_bin_Talabuddin",
-    "pc": null,
+    "pc": [
+      "Kompas: Biografi Haji Salahuddin bin Talabuddin",
+      "https://regional.kompas.com/read/2022/11/07/210045878/biografi-haji-salahuddin-bin-talabuddin-pejuang-merah-putih-dari-halmahera"
+    ],
     "q": {
       "q": "What is Salahuddin bin Talabuddin especially remembered for?",
       "a": [
@@ -6557,7 +6593,7 @@ const HEROES_DATA = [
     "elev": "1965",
     "prov": "Central Java",
     "region": "Java",
-    "role": "General in the Army, killed by the 30&nbsp;September Movement",
+    "role": "General in the Army, killed by the 30 September Movement",
     "bio": [
       "Siswondo Parman (4 August 1918 – 1 October 1965) or more popularly known such as in streets name as S.  Parman, was a soldier in the Indonesian Army.",
       "He was kidnapped from his home in Jakarta by members of the 30 September Movement in the early hours of October 1.  He was later killed at Lubang Buaya.",
@@ -6566,7 +6602,7 @@ const HEROES_DATA = [
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/S_Parman.jpg/500px-S_Parman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "key": [
       "Origin / region: Central Java (Java)",
-      "General in the Army, killed by the 30&nbsp;September Movement",
+      "General in the Army, killed by the 30 September Movement",
       "Named National Hero of Indonesia in 1965"
     ],
     "legacy": "Honored in 1965 as a National Hero from Central Java.",
@@ -6776,7 +6812,7 @@ const HEROES_DATA = [
     "elev": "1965",
     "prov": "DI Yogyakarta",
     "region": "Java",
-    "role": "Colonel in the Army, killed by the 30&nbsp;September Movement",
+    "role": "Colonel in the Army, killed by the 30 September Movement",
     "bio": [
       "Raden Sugiyono Mangunwiyoto (12 August 1926 – 1 October 1965) was one of 10 revolutionary heroes of Indonesia. He was kidnapped and killed by members of the 30 September Movement.",
       "Sugiyono Mangunwiyoto is closely associated with DI Yogyakarta and was officially designated a National Hero of Indonesia in 1965."
@@ -6784,7 +6820,7 @@ const HEROES_DATA = [
     "photo": "https://upload.wikimedia.org/wikipedia/commons/5/59/Sugiyono_Mangunwiyoto_1966_Indonesia_stamp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "key": [
       "Origin / region: DI Yogyakarta (Java)",
-      "Colonel in the Army, killed by the 30&nbsp;September Movement",
+      "Colonel in the Army, killed by the 30 September Movement",
       "Named National Hero of Indonesia in 1965"
     ],
     "legacy": "Honored in 1965 as a National Hero from DI Yogyakarta.",
@@ -6817,7 +6853,7 @@ const HEROES_DATA = [
       "Suharso (1912–1971), also spelled Soeharso, was an Indonesian medical doctor known for his work with disabled people and in the rehabilitation of people injured during the Indonesian National Revolution. He was declared to be a National Hero of Indonesia in 1973.",
       "Suharso is closely associated with Central Java and was officially designated a National Hero of Indonesia in 1973."
     ],
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Suharso_2001_Indonesia_stamp.jpg/500px-Suharso_2001_Indonesia_stamp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4HVxAf48ZFOf2S24jF6pxfErrfgZ7eDLG3hnYiSbiAQ&s=10",
     "key": [
       "Origin / region: Central Java (Java)",
       "Medical pioneer in prosthetics",
@@ -7072,7 +7108,7 @@ const HEROES_DATA = [
       "Mahmud Ri’ayat Shah Zilu’llah fil’Alam Khalifat ul-Muminin ibni al-Marhum Sultan ‘Abdu’l Jalil Shah (Malay: محمود رعایة شاه ظل‌ الله في العالم خلیفة المؤمنين ابن المرحوم سلطان عبد الجلیل شاه, 24 March 1756 – 1811) was the 17th Sultan of Johor and Johor's dependencies who reigned from 1770 to 1811. Exercising little power over the sultanate where actual power was held under the Bugis court faction, the Tuhfat al-Nafis nevertheless mentions him as an able statesman who did what he could against insurmountable odds, while Abdullah Abdul Kadir attests to his good character.",
       "Sultan Mahmud Riayat Syah is closely associated with Riau Islands and was officially designated a National Hero of Indonesia in 2017."
     ],
-    "photo": null,
+    "photo": "https://jendelapuspita.com/wp-content/uploads/2024/12/SULTAN-MAHMUD-RIAYAT-SYAH-e1733157694165.jpg",
     "key": [
       "Origin / region: Riau Islands (Sumatra)",
       "Sultan of Riau Lingga, fought against Dutch colonial forces",
@@ -7080,7 +7116,10 @@ const HEROES_DATA = [
     ],
     "legacy": "Honored in 2017 as a National Hero from Riau Islands.",
     "url": "https://en.wikipedia.org/wiki/Mahmud_Shah_III_of_Johor",
-    "pc": null,
+    "pc": [
+      "kumparanNEWS: Kisah Kepahlawanan Sultan Mahmud Riayat Syah",
+      "https://kumparan.com/kumparannews/kisah-kepahlawanan-sultan-mahmud-riayat-syah-di-bumi-nusantara"
+    ],
     "q": {
       "q": "What is Sultan Mahmud Riayat Syah especially remembered for?",
       "a": [
@@ -7209,7 +7248,7 @@ const HEROES_DATA = [
     "elev": "1965",
     "prov": "Central Java",
     "region": "Java",
-    "role": "General in the Army, killed by the 30&nbsp;September Movement",
+    "role": "General in the Army, killed by the 30 September Movement",
     "bio": [
       "R.  Soeprapto (EYD: Suprapto; 20 June 1920 – 1 October 1965) was the Second Deputy Commander of the Indonesian Army, and was kidnapped from his home in Jakarta by members of the 30 September Movement in the early hours of 1 October.",
       "He was later killed at Lubang Buaya.",
@@ -7218,7 +7257,7 @@ const HEROES_DATA = [
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Soeprapto.jpg/500px-Soeprapto.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "key": [
       "Origin / region: Central Java (Java)",
-      "General in the Army, killed by the 30&nbsp;September Movement",
+      "General in the Army, killed by the 30 September Movement",
       "Named National Hero of Indonesia in 1965"
     ],
     "legacy": "Honored in 1965 as a National Hero from Central Java.",
@@ -7429,7 +7468,7 @@ const HEROES_DATA = [
     "elev": "1965",
     "prov": "Central Java",
     "region": "Java",
-    "role": "General in the Army, killed by the 30&nbsp;September Movement",
+    "role": "General in the Army, killed by the 30 September Movement",
     "bio": [
       "Major General Sutoyo Siswomiharjo (28 August 1922 – 1 October 1965) was an Indonesian general and one of six army generals kidnapped and later murdered during the attempted coup by the 30 September Movement.",
       "Sutoyo Siswomiharjo is closely associated with Central Java and was officially designated a National Hero of Indonesia in 1965."
@@ -7437,7 +7476,7 @@ const HEROES_DATA = [
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Sutoyo.jpg/500px-Sutoyo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "key": [
       "Origin / region: Central Java (Java)",
-      "General in the Army, killed by the 30&nbsp;September Movement",
+      "General in the Army, killed by the 30 September Movement",
       "Named National Hero of Indonesia in 1965"
     ],
     "legacy": "Honored in 1965 as a National Hero from Central Java.",
@@ -7507,7 +7546,7 @@ const HEROES_DATA = [
       "Syaikhona Muhammad Kholil bin Abdul Latif al-Bangkalani (1835–1925), affectionately called Mbah Kholil, was a towering Islamic scholar from Bangkalan, Madura, East Java.",
       "Known as the teacher of Indonesia’s foremost ulama—including K.H. Hasyim Asy’ari and K.H. Wahab Hasbullah—he inspired a spirit of religious devotion paired with love of homeland. He was named a National Hero of Indonesia in 2025."
     ],
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Copyright-problem.svg/500px-Copyright-problem.svg.png?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5I91JrrJ-azeSZQ_LWQ5sly5_EfX9hqyIOksEjYVxew&s=10",
     "key": [
       "Born in Bangkalan, Madura, East Java in 1835",
       "Mentored K.H. Hasyim Asy’ari and other NU founders",
@@ -8494,7 +8533,7 @@ const HEROES_DATA = [
       "In 1693 he was exiled to the Cape of Good Hope, South Africa, which resulted in his establishing Islam in the Cape.",
       "For enduring contributions to Indonesia’s freedom and nationhood, Yusuf Tajul Khalwati was officially named a National Hero of Indonesia in 1995."
     ],
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Kisah_Tuanta_Salamaka_%28page_57_crop%29.jpg/500px-Kisah_Tuanta_Salamaka_%28page_57_crop%29.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo": "https://tokoh.id/wp-content/uploads/2017/07/syekh-yusuf-tajul-khalwati-bio-235x300.jpg",
     "key": [
       "Origin / region: South Sulawesi (Sulawesi)",
       "Islamic leader, led a guerrilla rebellion against the Dutch East Indi…",
@@ -8510,7 +8549,7 @@ const HEROES_DATA = [
       "q": "What is Yusuf Tajul Khalwati especially remembered for?",
       "a": [
         "Islamic leader, led a guerrilla rebellion against the Dutch East India Company",
-        "Colonel in the Army, killed by the 30&nbsp;September Movement",
+        "Colonel in the Army, killed by the 30 September Movement",
         "Leader of a rebellion against the Japanese occupation forces in Blitar",
         "Independence activist, first governor of Sumatra"
       ],
